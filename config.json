@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicepetch",
+        "uuid": 10585938,
+        "checksum": "t469s8"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
